@@ -8,16 +8,35 @@
         "type": "tabs",
         "children": [
           {
-            "id": "63dcd722ca00ec04",
+            "id": "5d250766901d2d3d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Scripts/Powershell/Powershell Scripts - AD.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Powershell Scripts - AD"
+            }
+          },
+          {
+            "id": "966c909bdf40d401",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Scripts/Powershell/Create AD Users from a CSV File using PowerShell.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Create AD Users from a CSV File using PowerShell"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -109,12 +128,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Scripts/Excel Formula/Excel User Name Split.md",
+                "file": "Scripts/Powershell/Create AD Users from a CSV File using PowerShell.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Excel User Name Split"
+              "title": "Outgoing links from Create AD Users from a CSV File using PowerShell"
             }
           },
           {
@@ -181,17 +200,23 @@
   },
   "active": "364642e8d9eb70ef",
   "lastOpenFiles": [
+    "Scripts/Powershell/Create AD Users from a CSV File using PowerShell.md",
+    "Scripts/Powershell/Powershell Scripts - AD.md",
+    "Zabbix/Adding a Windows Server Host to Existing Zabbix Server.md",
+    "Zabbix",
+    "New folder",
+    "Scripts/Excel Formula/Generate email IDs automatically using the username.md",
+    "images/Username_mailid.png",
+    "images/Screenshot 2026-07-09 163531.png",
+    "images/Mail-ID_Username.png",
+    "images/Screenshot 2026-07-09 161911.png",
+    "Scripts/Excel Formula/Excel User Name Split.md",
+    "images/Excel_Name_2.png",
+    "images/Excel_name_1.png",
     "images/Excel_Name_B.png",
     "images/Excel_Name_A.png",
     "images/Excel_Name_.png",
     "images/Excel_name_A.png",
-    "images/Screenshot 2026-07-08 152943.png",
-    "images/Screenshot 2026-07-08 153024.png",
-    "images/Excel_Name_Split.png",
-    "images/Excel Name Split.png",
-    "images/Screenshot 2026-07-08 152513.png",
-    "Scripts/Excel Formula/Excel User Name Split.md",
-    "Scripts/Powershell/Powershell Scripts.md",
     "Scripts/Powershell Scripts.md",
     "Scripts/Excel Formula",
     "Scripts/Commands/New folder",
@@ -206,15 +231,11 @@
     "Opensource/Proxmox.md",
     "Issues & Errors/Sync-Thing Error.md",
     "Proxmox.md",
-    "images/ProxWebUI.png",
-    "images/Screenshot 2026-07-07 123109.png",
     "Proxmox VM creation.md",
     "Opensource/Fog setup.md",
     "Linux setup/Linux server setup.md",
     "Issues & Errors/complete boot-repair + GRUB recovery + Windows fix documentation.md",
     "Linux setup/Sync-Thing Error.md",
-    "Opensource",
-    "Opensources",
     "GitHub/GitHub Account Creation & Setup Guide.md",
     "GitHub Account Creation & Setup Guide.md",
     "Fog setup.md",
@@ -224,7 +245,6 @@
     "files/Untitled 1.md",
     "README.md",
     "complete boot-repair + GRUB recovery + Windows fix documentation.md",
-    "CBE DOCUMENTATION.md",
-    "2026-06-11.md"
+    "CBE DOCUMENTATION.md"
   ]
 }
