@@ -170,7 +170,7 @@ Zabbix 504
     ↓
 Root filesystem 100% full
     ↓
-SNMP trap log grew to ~44 GB
+SNMP trap log grew to ~100GB
     ↓
 MySQL could not create temporary files / complete database operations
     ↓
@@ -185,13 +185,3 @@ Nginx returned 504 Gateway Timeout
 ## Solution
 
 Clear excessive snmptraps.log → Recover disk space → Restart MySQL/Zabbix services → Verify Zabbix login.
-
-## Important Future Prevention
-
-The SNMP trap log should be monitored and rotated/limited so that it cannot consume the entire root filesystem again.
-
-For future 504 errors, always check:
-
-    df -h /
-
-BEFORE starting to kill MySQL processes or modifying/deleting Zabbix database tables.
