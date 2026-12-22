@@ -72,9 +72,9 @@ Problem file:
 
 **IMPORTANT**: Do NOT delete the Docker volume.
 
-**DO NOT RUNTHIS CMD:**
+***DO NOT RUN THIS CMD 
 
-    DONT RUN sudo docker volume rm zabbix-docker_snmptraps
+    *** DONT RUN*** sudo docker volume rm zabbix-docker_snmptraps
 
 **Instead**, truncate only the log file:
 
