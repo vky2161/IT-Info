@@ -70,13 +70,13 @@ Problem file:
 
 ## 6. Clear the Large Log
 
-IMPORTANT: Do NOT delete the Docker volume.
+**IMPORTANT**: Do NOT delete the Docker volume.
 
-DO NOT run:
+**DO NOT RUNTHIS CMD:**
 
-    sudo docker volume rm zabbix-docker_snmptraps
+    DONT RUN sudo docker volume rm zabbix-docker_snmptraps
 
-Instead, truncate only the log file:
+**Instead**, truncate only the log file:
 
     sudo truncate -s 0 /var/lib/docker/volumes/zabbix-docker_snmptraps/_data/snmptraps.log
 
