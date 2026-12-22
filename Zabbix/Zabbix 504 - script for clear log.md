@@ -1,3 +1,12 @@
+## Problem
+[Zabbix 504 Gateway Timeout](Zabbix%20504%20Gateway%20Timeout.md)
+
+Zabbix web interface showed:
+
+    504 Gateway Time-out
+    nginx/1.28.0
+
+Login was failing / timing out.
 ## **1. Create the automation script**
 
 Create a file:

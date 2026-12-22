@@ -185,3 +185,5 @@ Nginx returned 504 Gateway Timeout
 ## Solution
 
 Clear excessive snmptraps.log → Recover disk space → Restart MySQL/Zabbix services → Verify Zabbix login.
+
+
