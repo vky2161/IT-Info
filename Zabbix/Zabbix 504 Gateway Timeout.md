@@ -72,7 +72,7 @@ Problem file:
 
 **IMPORTANT**: Do NOT delete the Docker volume.
 
-***DO NOT RUN THIS CMD 
+**DO NOT RUN THIS CMD** 
 
     *** DONT RUN*** sudo docker volume rm zabbix-docker_snmptraps
 
