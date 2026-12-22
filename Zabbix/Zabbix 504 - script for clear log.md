@@ -1,6 +1,8 @@
 ## Problem
 
 [Zabbix 504 Gateway Timeout](./Zabbix%20504%20Gateway%20Timeout.md)
+Please refer to the above link and proceed with the script accordingly.
+
 Zabbix web interface showed:
 
     504 Gateway Time-out
